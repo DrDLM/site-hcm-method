@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Méthode HCM™ — Human Coherence Mapping · Institut 2DMP</title>
+  <meta name="description" content="La méthode HCM™ (Human Coherence Mapping) est une approche scientifique de la performance humaine : 4 couches fonctionnelles, prévention TMS, performance sportive, management RH. Formations certifiantes Qualiopi." />
+  <meta name="keywords" content="HCM méthode, Human Coherence Mapping, prévention TMS, performance sportive, management scientifique, DrDLM, MOOVE NEURO PROFILE MINDSET, formation certifiante" />
+  <meta property="og:title" content="Méthode HCM™ — Institut 2DMP" />
+  <meta property="og:description" content="La méthode qui change la lecture du travail, du sport et de la performance humaine." />
+  <meta property="og:image" content="https://www.2dmp-institut.fr/FULL_TEXT_DARK.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="https://www.2dmp-institut.fr/EMBLEM_DARK.png" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --noir: #0A0A0A; --or: #C9A84C; --or-dark: #9D8233;
+      --blanc: #FFFFFF; --gris: #6B7280; --gris-clair: #F4F4F5;
+      --green: #4ADE80; --blue: #60A5FA; --purple: #C084FC;
+      --gris-border: rgba(255,255,255,0.12);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Georgia', serif; background: var(--blanc); color: var(--noir); line-height: 1.7; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: var(--noir); border-bottom: 1px solid var(--gris-border);
+      padding: 0 2rem; height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+    .nav-logo img { height: 36px; }
+    .nav-logo span { color: var(--or); font-family: -apple-system, Arial, sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; }
+    .nav-cta { background: var(--or); color: var(--noir); font-family: -apple-system, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 10px 22px; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--or-dark); }
+
+    section { padding: 7rem 2rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .container-narrow { max-width: 760px; margin: 0 auto; }
+    .overline { font-family: -apple-system, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--or); margin-bottom: 1rem; }
+    h2 { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; letter-spacing: -1px; line-height: 1.15; margin-bottom: 1.5rem; }
+    h2 em { color: var(--or); font-style: normal; }
+
+    /* HERO */
+    .hero { min-height: 100vh; background: var(--noir); display: flex; align-items: center; padding: 8rem 2rem 5rem; position: relative; overflow: hidden; }
+    .hero::after { content: 'HCM'; position: absolute; right: -2%; top: 10%; font-family: -apple-system, Arial, sans-serif; font-size: 22vw; font-weight: 900; color: rgba(201,168,76,0.04); letter-spacing: -0.05em; pointer-events: none; line-height: 1; }
+    .hero-tag { font-family: -apple-system, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--or); margin-bottom: 1.5rem; }
+    .hero h1 { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(2.8rem, 6vw, 5.5rem); font-weight: 800; line-height: 1.0; letter-spacing: -2px; color: var(--blanc); margin-bottom: 1.5rem; }
+    .hero h1 em { color: var(--or); font-style: normal; }
+    .hero-sub { font-size: 1.2rem; color: rgba(255,255,255,0.65); max-width: 600px; margin-bottom: 3rem; line-height: 1.8; }
+    .btn-primary { background: var(--or); color: var(--noir); font-family: -apple-system, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 32px; text-decoration: none; display: inline-block; transition: background 0.2s; }
+    .btn-primary:hover { background: var(--or-dark); }
+    .btn-secondary { border: 1px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.8); font-family: -apple-system, Arial, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 16px 32px; text-decoration: none; display: inline-block; transition: border-color 0.2s, color 0.2s; }
+    .btn-secondary:hover { border-color: var(--or); color: var(--or); }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 4rem; }
+    .hero-stat-row { display: flex; flex-wrap: wrap; gap: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--gris-border); }
+    .hero-stat .v { font-family: -apple-system, Arial, sans-serif; font-size: 2rem; font-weight: 800; color: var(--or); }
+    .hero-stat .l { font-family: -apple-system, Arial, sans-serif; font-size: 11px; color: rgba(255,255,255,0.4); letter-spacing: 1px; margin-top: 2px; }
+
+    /* DEFINITION */
+    .definition-box { background: var(--gris-clair); padding: 3rem; margin: 3rem 0; border-left: 6px solid var(--or); }
+    .definition-box .def-title { font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--or); margin-bottom: 1rem; }
+    .definition-box p { font-size: 1.15rem; color: var(--noir); line-height: 1.8; }
+
+    /* DIMENSION CARDS */
+    .dim-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0; margin-top: 3rem; }
+    .dim-card { padding: 2.5rem 2rem; border: 1px solid rgba(10,10,10,0.08); position: relative; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+    .dim-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .dim-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+    .dim-moove::before { background: var(--or); }
+    .dim-neuro::before { background: var(--blue); }
+    .dim-profile::before { background: var(--purple); }
+    .dim-mindset::before { background: var(--green); }
+    .dim-num { font-family: -apple-system, Arial, sans-serif; font-size: 3rem; font-weight: 900; opacity: 0.06; position: absolute; top: 1rem; right: 1.5rem; }
+    .dim-code { font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 0.75rem; }
+    .dim-moove .dim-code { color: var(--or); }
+    .dim-neuro .dim-code { color: var(--blue); }
+    .dim-profile .dim-code { color: var(--purple); }
+    .dim-mindset .dim-code { color: var(--green); }
+    .dim-card h3 { font-family: -apple-system, Arial, sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--noir); margin-bottom: 0.75rem; }
+    .dim-card p { font-size: 0.875rem; color: var(--gris); line-height: 1.7; }
+    .dim-tests { margin-top: 1.25rem; font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; font-style: italic; color: var(--or-dark); }
+    .dim-apps { margin-top: 0.75rem; }
+    .dim-app { display: inline-block; font-family: -apple-system, Arial, sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 3px 8px; margin: 2px; background: var(--gris-clair); color: var(--gris); }
+
+    /* SCIENCE */
+    .science-dark { background: var(--noir); }
+    .science-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+    .science-card { border: 1px solid rgba(255,255,255,0.1); padding: 2rem; }
+    .science-card .ref-name { font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; font-weight: 700; color: var(--or); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .science-card h3 { font-family: -apple-system, Arial, sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--blanc); margin-bottom: 0.5rem; }
+    .science-card p { font-size: 0.85rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
+    .science-card .journal { font-size: 0.75rem; color: rgba(255,255,255,0.3); font-style: italic; margin-top: 0.75rem; font-family: -apple-system, Arial, sans-serif; }
+
+    /* APPLICATIONS */
+    .app-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 3rem; }
+    .app-tab { padding: 2.5rem 2rem; border: 1px solid rgba(10,10,10,0.1); text-align: center; transition: background 0.2s; }
+    .app-tab:hover { background: var(--gris-clair); }
+    .app-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .app-tab h3 { font-family: -apple-system, Arial, sans-serif; font-size: 1rem; font-weight: 700; color: var(--noir); margin-bottom: 0.75rem; }
+    .app-tab p { font-size: 0.875rem; color: var(--gris); }
+    .app-tab a { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1rem; font-family: -apple-system, Arial, sans-serif; font-size: 0.75rem; font-weight: 700; color: var(--or); text-decoration: none; letter-spacing: 0.5px; text-transform: uppercase; }
+
+    /* FORMATIONS */
+    .section-dark { background: var(--noir); }
+    .formation-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+    .formation-item { border: 1px solid rgba(255,255,255,0.1); padding: 2rem; }
+    .formation-item .level { font-family: -apple-system, Arial, sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--or); margin-bottom: 0.5rem; }
+    .formation-item h3 { font-family: -apple-system, Arial, sans-serif; font-size: 1rem; font-weight: 700; color: var(--blanc); margin-bottom: 0.5rem; }
+    .formation-item .details { font-family: -apple-system, Arial, sans-serif; font-size: 0.75rem; color: rgba(255,255,255,0.4); margin-bottom: 1rem; }
+    .formation-item p { font-size: 0.875rem; color: rgba(255,255,255,0.55); line-height: 1.6; margin-bottom: 1.5rem; }
+    .formation-item a { display: inline-flex; align-items: center; gap: 0.4rem; font-family: -apple-system, Arial, sans-serif; font-size: 0.75rem; font-weight: 700; color: var(--or); text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* FONDATEUR */
+    .fondateur { display: flex; gap: 4rem; align-items: flex-start; flex-wrap: wrap; margin-top: 3rem; }
+    .fondateur-text { flex: 1 1 400px; }
+    .fondateur-text h3 { font-family: -apple-system, Arial, sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--noir); margin-bottom: 0.25rem; }
+    .fondateur-text .titre { font-family: -apple-system, Arial, sans-serif; font-size: 0.8rem; color: var(--or); letter-spacing: 1px; margin-bottom: 1.5rem; }
+    .fondateur-text p { font-size: 0.95rem; color: var(--gris); line-height: 1.8; margin-bottom: 1rem; }
+    .fondateur-creds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+    .cred { background: var(--gris-clair); font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; font-weight: 700; padding: 5px 12px; color: var(--noir); letter-spacing: 0.5px; }
+
+    /* CTA FINAL */
+    .cta-final { background: var(--or); padding: 6rem 2rem; text-align: center; }
+    .cta-final h2 { color: var(--noir); }
+    .cta-final p { color: rgba(10,10,10,0.7); font-size: 1.1rem; max-width: 560px; margin: 1.5rem auto 2.5rem; }
+    .btn-dark { background: var(--noir); color: var(--blanc); font-family: -apple-system, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 32px; text-decoration: none; display: inline-block; transition: background 0.2s; }
+    .btn-dark:hover { background: #1A1A1A; }
+
+    footer { background: var(--noir); color: rgba(255,255,255,0.4); padding: 3rem 2rem; text-align: center; }
+    footer img { height: 40px; opacity: 0.7; margin-bottom: 1.5rem; display: block; margin-left: auto; margin-right: auto; }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem; margin: 1.5rem 0; }
+    .footer-links a { font-family: -apple-system, Arial, sans-serif; font-size: 0.75rem; color: rgba(255,255,255,0.5); text-decoration: none; letter-spacing: 1px; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--or); }
+    .footer-copy { font-family: -apple-system, Arial, sans-serif; font-size: 0.7rem; letter-spacing: 1px; }
+    .footer-trademarks { margin-top: 0.75rem; color: rgba(255,255,255,0.2); font-size: 0.65rem; font-family: -apple-system, Arial, sans-serif; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0 1rem; }
+      .nav-logo span { display: none; }
+      section { padding: 4rem 1.25rem; }
+      .hero { padding: 7rem 1.25rem 4rem; }
+      .app-tabs { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="https://www.2dmp-institut.fr" class="nav-logo">
+    <img src="https://www.2dmp-institut.fr/FULL_TEXT_LIGHT.png" alt="Institut 2DMP" />
+    <span>Institut 2DMP</span>
+  </a>
+  <a href="https://www.2dmp-institut.fr/formations" class="nav-cta">Commencer gratuitement →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-tag">Méthode propriétaire · Certifiée · Fondée sur les preuves · Dr Pierre Duchesne de Lamotte</div>
+    <h1><em>Human Coherence</em><br />Mapping</h1>
+    <p class="hero-sub">La méthode qui lit ce que les approches standard ne voient pas. 4 couches fonctionnelles. 1 principe : chaque individu possède un profil unique — et mérite une lecture qui le respecte.</p>
+    <div class="hero-ctas">
+      <a href="https://www.2dmp-institut.fr/formations/introduction-methode-hcm-gratuit" class="btn-primary">Découvrir HCM™ — Gratuit</a>
+      <a href="https://www.2dmp-institut.fr/parcours" class="btn-secondary">La Voie HCM™ →</a>
+    </div>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="v">4</div><div class="l">Couches fonctionnelles</div></div>
+      <div class="hero-stat"><div class="v">95+</div><div class="l">Références scientifiques</div></div>
+      <div class="hero-stat"><div class="v">32</div><div class="l">Formations certifiantes</div></div>
+      <div class="hero-stat"><div class="v">3</div><div class="l">Domaines d'application</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DÉFINITION -->
+<section>
+  <div class="container">
+    <div class="overline">Qu'est-ce que HCM™ ?</div>
+    <h2>Une méthode de lecture,<br />pas d'adaptation</h2>
+    <p style="max-width:620px; font-size:1.05rem; color:var(--gris); margin-bottom:2rem;">
+      La plupart des approches en santé au travail, en performance sportive ou en management cherchent à adapter l'individu au standard. HCM™ fait l'inverse : elle cartographie le profil fonctionnel réel de l'individu pour aligner le contexte sur lui.
+    </p>
+    <div class="definition-box">
+      <div class="def-title">Définition HCM™</div>
+      <p>Human Coherence Mapping (HCM™) est un système d'analyse fonctionnelle de l'individu en 4 couches — MOOVE, NEURO, PROFILE, MINDSET — permettant d'identifier la couche limitante qui génère le COF™ (Coût Fonctionnel) et d'intervenir avec précision sur la cause, non sur les symptômes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 DIMENSIONS -->
+<section style="background: var(--gris-clair); padding-bottom:5rem;">
+  <div class="container">
+    <div class="overline">Architecture de la méthode</div>
+    <h2>Les 4 dimensions<br />de l'individu</h2>
+    <p style="max-width:600px; font-size:1.05rem; color:var(--gris); margin-bottom:0;">
+      Chaque individu est analysé selon ces 4 couches. La couche qui concentre le plus de friction — la couche limitante — est celle sur laquelle l'intervention sera la plus efficace.
+    </p>
+    <div class="dim-grid">
+      <div class="dim-card dim-moove">
+        <div class="dim-num">1</div>
+        <div class="dim-code">MOOVE — Couche 1</div>
+        <h3>Biomécanique &amp; Mouvement</h3>
+        <p>Les préférences motrices naturelles, le schéma postural, l'organisation visuo-posturale (œil directeur, œil moteur, cadran préférentiel), les asymétries neuromotrices fonctionnelles.</p>
+        <div class="dim-tests">Tests : Marsman · Test de Fukuda 50 pas · Organisation visuo-posturale</div>
+        <div class="dim-apps">
+          <span class="dim-app">TMS</span><span class="dim-app">Sport</span><span class="dim-app">Ergonomie</span>
+        </div>
+      </div>
+      <div class="dim-card dim-neuro">
+        <div class="dim-num">2</div>
+        <div class="dim-code">NEURO — Couche 2</div>
+        <h3>Contrôle moteur &amp; Neurophysiologie</h3>
+        <p>Le contrôle moteur, l'intégration sensorielle, le traitement vestibulaire, la proprioception, les réflexes archaïques retenus, la signature neuromotrice individuelle au travail ou en sport.</p>
+        <div class="dim-tests">Tests : Fukuda · Romberg yeux fermés · TIM · Dual-task</div>
+        <div class="dim-apps">
+          <span class="dim-app">Performance</span><span class="dim-app">Réhabilitation</span><span class="dim-app">Clinique</span>
+        </div>
+      </div>
+      <div class="dim-card dim-profile">
+        <div class="dim-num">3</div>
+        <div class="dim-code">PROFILE — Couche 3</div>
+        <h3>Organisation cognitive &amp; Décision</h3>
+        <p>Les 4 dynamiques décisionnelles, les modes de traitement de l'information (analytique/global, séquentiel/simultané), la compatibilité entre le profil cognitif et le rôle réel exercé.</p>
+        <div class="dim-tests">Grille Rôle Réel HCM™ · Profil décisionnel · Entretien structuré</div>
+        <div class="dim-apps">
+          <span class="dim-app">RH</span><span class="dim-app">Management</span><span class="dim-app">Recrutement</span>
+        </div>
+      </div>
+      <div class="dim-card dim-mindset">
+        <div class="dim-num">4</div>
+        <div class="dim-code">MINDSET — Couche 4</div>
+        <h3>Motivation &amp; Engagement durable</h3>
+        <p>Les 6 familles de contraintes motivationnelles, les moteurs intrinsèques fondamentaux, les résistances au changement, le niveau d'engagement durable sans surcoût psychologique.</p>
+        <div class="dim-tests">Entretien motivationnel HCM™ · Profil de contraintes MINDSET</div>
+        <div class="dim-apps">
+          <span class="dim-app">Burnout</span><span class="dim-app">Engagement</span><span class="dim-app">Turnover</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section>
+  <div class="container">
+    <div class="overline">3 domaines d'application</div>
+    <h2>HCM™ s'applique<br />partout où l'humain performe</h2>
+    <div class="app-tabs">
+      <div class="app-tab">
+        <div class="app-icon">⚕</div>
+        <h3>Santé au Travail &amp; Prévention TMS</h3>
+        <p>Identifier la couche limitante qui génère les TMS persistants. Intervenir sur la cause, pas sur le symptôme. Réduire le COF™ chronique avant la blessure.</p>
+        <a href="https://www.2dmp-institut.fr/formations/sante-travail-prevention-tms">Formation certifiante 50h →</a>
+      </div>
+      <div class="app-tab">
+        <div class="app-icon">⚡</div>
+        <h3>Performance Sportive &amp; DrDLM™</h3>
+        <p>Protéger l'expression du potentiel de l'athlète sous pression. Préparer mentalement avec précision. Identifier les interférences fonctionnelles qui limitent la performance.</p>
+        <a href="https://www.2dmp-institut.fr/formations/preparation-mentale-sportif-exceptionnel">Formation certifiante 21h →</a>
+      </div>
+      <div class="app-tab">
+        <div class="app-icon">◈</div>
+        <h3>RH, Management &amp; CE®</h3>
+        <p>Lire les désalignements profil/rôle. Construire des équipes cohérentes. Prévenir le turnover par l'architecture fonctionnelle RH plutôt que les leviers classiques d'engagement.</p>
+        <a href="https://www.2dmp-institut.fr/formations/collaborateur-exceptionnel-rh-entrepreneurs">Formation CE® 790€ →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENCE -->
+<section class="science-dark">
+  <div class="container">
+    <div class="overline" style="color:var(--or);">Fondements scientifiques</div>
+    <h2 style="color:var(--blanc);">95+ publications <em>peer-reviewed</em></h2>
+    <p style="color:rgba(255,255,255,0.6); max-width:600px; font-size:1.05rem; margin-bottom:0;">
+      La méthode HCM™ n'est pas un modèle conceptuel. Chaque outil clinique, chaque test, chaque intervention s'appuie sur une littérature scientifique identifiée, datée et citée dans nos formations.
+    </p>
+    <div class="science-grid">
+      <div class="science-card">
+        <div class="ref-name">Fukuda, K. (1959)</div>
+        <h3>Test de Fukuda — Asymétries neuromotrices</h3>
+        <p>Détection des déviations du système vestibulaire sur 50 pas, yeux fermés. Signature des asymétries neuromotrices unilatérales impliquées dans les TMS persistants.</p>
+        <div class="journal">Acta Oto-Laryngologica, Supplement 161:1–196</div>
+      </div>
+      <div class="science-card">
+        <div class="ref-name">Gabbett, T.J. (2016)</div>
+        <h3>Paradoxe de la prévention des blessures</h3>
+        <p>Ratio charge aiguë/chronique (ACWR). Fondement scientifique du monitoring sportif NBP. Démonstration que la surcharge relative prédit les blessures mieux que la charge absolue.</p>
+        <div class="journal">British Journal of Sports Medicine, 50(5):273–280</div>
+      </div>
+      <div class="science-card">
+        <div class="ref-name">Wulf, G., Lewthwaite, R. (2016)</div>
+        <h3>Focus externe vs focus interne — OPTIMAL Theory</h3>
+        <p>Supériorité du focus externe sur le focus interne pour la performance motrice. Base neurophysiologique de la méthode DrDLM™ en préparation mentale sportive.</p>
+        <div class="journal">Psychonomic Bulletin & Review, 23(5):1382–1414</div>
+      </div>
+      <div class="science-card">
+        <div class="ref-name">Dietrich, A. (2004)</div>
+        <h3>Hypofrontalité transiente — Neurophysiologie du Flow</h3>
+        <p>Réduction de l'activité du cortex préfrontal pendant les états de flow. Explication neurologique de la performance experte sous pression. Pilier de la préparation mentale DrDLM™.</p>
+        <div class="journal">Consciousness and Cognition, 13(4):746–761</div>
+      </div>
+      <div class="science-card">
+        <div class="ref-name">Saw, A.E. et al. (2016)</div>
+        <h3>Monitoring — Mesures subjectives vs objectives</h3>
+        <p>Les mesures subjectives (RPE, sommeil, fatigue perçue) prédisent mieux la surcharge que les biomarqueurs seuls. Justification scientifique du monitoring multi-dimensionnel NBP.</p>
+        <div class="journal">British Journal of Sports Medicine, 50(20):1456–1460</div>
+      </div>
+      <div class="science-card">
+        <div class="ref-name">ANS/INSEP — Sport Data Hub (2020–2025)</div>
+        <h3>56% des médailles France Paris 2024</h3>
+        <p>Les athlètes suivis par le réseau Grand INSEP via le Sport Data Hub ont remporté 78 des 139 médailles françaises à Paris 2024. Validation institutionnelle du monitoring scientifique.</p>
+        <div class="journal">Agence Nationale du Sport — france.sport</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:3rem;">
+      <a href="https://www.2dmp-institut.fr/references" class="btn-primary" style="display:inline-block;">Accéder à la bibliographie complète (95+ refs) →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATIONS -->
+<section>
+  <div class="container">
+    <div class="overline">Formations certifiantes</div>
+    <h2>Maîtrisez HCM™ —<br />du gratuit à l'expert</h2>
+    <div class="formation-list">
+      <div class="formation-item" style="border:1px solid rgba(10,10,10,0.1);">
+        <div class="level" style="color:#15803D;">Gratuit · 45 min</div>
+        <h3 style="color:var(--noir);">Introduction à la Méthode HCM™</h3>
+        <div class="details" style="color:var(--gris);">QCM diagnostic · 4 dimensions · Règle d'or</div>
+        <p style="color:var(--gris);">Découvrez les fondements de HCM™ avec un questionnaire de positionnement qui personalise immédiatement votre parcours.</p>
+        <a href="https://www.2dmp-institut.fr/formations/introduction-methode-hcm-gratuit" style="color:#15803D;">Accéder gratuitement →</a>
+      </div>
+      <div class="formation-item" style="border:1px solid rgba(10,10,10,0.1);">
+        <div class="level">Initiation · 2h · 97 €</div>
+        <h3 style="color:var(--noir);">Initiation HCM™ — Santé &amp; TMS</h3>
+        <div class="details" style="color:var(--gris);">Qualiopi · Immédiatement opérationnel</div>
+        <p style="color:var(--gris);">Cas TMS réels lus par la méthode HCM™. Identifier la couche limitante, lire le COF™, proposer une intervention ciblée.</p>
+        <a href="https://www.2dmp-institut.fr/formations/sante-travail-initiation-hcm" style="color:var(--or);">Voir la formation →</a>
+      </div>
+      <div class="formation-item" style="border:1px solid rgba(10,10,10,0.1);">
+        <div class="level">Complet · 50h · 1 490 €</div>
+        <h3 style="color:var(--noir);">Santé au Travail &amp; Prévention TMS</h3>
+        <div class="details" style="color:var(--gris);">Qualiopi · DPC · FIF-PL · OPCO · 8 blocs · 32 modules</div>
+        <p style="color:var(--gris);">La formation certifiante de référence. Maîtrise complète de la méthode HCM™ appliquée à la prévention TMS et à l'analyse fonctionnelle terrain.</p>
+        <a href="https://www.2dmp-institut.fr/formations/sante-travail-prevention-tms" style="color:var(--or);">Programme complet →</a>
+      </div>
+      <div class="formation-item" style="border:1px solid rgba(10,10,10,0.1);">
+        <div class="level">Certifiante · 21h · 990 €</div>
+        <h3 style="color:var(--noir);">Préparation Mentale du Sportif Exceptionnel™</h3>
+        <div class="details" style="color:var(--gris);">Qualiopi · DPC · Méthode DrDLM™ complète</div>
+        <p style="color:var(--gris);">Application HCM™ à la haute performance sportive. Attention, Activation, Contexte — les 3 leviers DrDLM™ pour protéger l'expression du potentiel.</p>
+        <a href="https://www.2dmp-institut.fr/formations/preparation-mentale-sportif-exceptionnel" style="color:var(--or);">Voir la formation →</a>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:3rem;">
+      <a href="https://www.2dmp-institut.fr/formations" class="btn-primary" style="display:inline-block;">Voir le catalogue complet — 32 formations →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FONDATEUR -->
+<section style="background:var(--gris-clair);">
+  <div class="container">
+    <div class="overline">Le créateur de la méthode</div>
+    <div class="fondateur">
+      <div style="width:160px; height:160px; background:var(--noir); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+        <img src="https://www.2dmp-institut.fr/FULL_TEXT_LIGHT.png" alt="Institut 2DMP" style="width:120px; opacity:0.8;" />
+      </div>
+      <div class="fondateur-text">
+        <h3>Dr Pierre Duchesne de Lamotte</h3>
+        <div class="titre">Médecin · Fondateur Institut 2DMP · Créateur HCM™ · DrDLM™ · CE®</div>
+        <p>Médecin spécialisé en biomécanique clinique, neurosciences du mouvement et performance humaine, le Dr Duchesne de Lamotte a développé la méthode HCM™ à partir de son expérience clinique en médecine du sport et en médecine du travail.</p>
+        <p>Sa conviction fondatrice : les TMS, le burnout et l'échec de performance ne sont pas des fatalités — ils sont des signaux d'un désalignement fonctionnel mesurable et corrigible.</p>
+        <div class="fondateur-creds">
+          <span class="cred">Médecin du sport</span>
+          <span class="cred">Biomécanique clinique</span>
+          <span class="cred">Neurosciences du mouvement</span>
+          <span class="cred">HCM™ déposé INPI</span>
+          <span class="cred">DrDLM™ déposé INPI</span>
+          <span class="cred">CE® déposé INPI</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<div class="cta-final">
+  <div class="container-narrow">
+    <div class="overline" style="color:rgba(10,10,10,0.5); text-align:center;">Premier pas</div>
+    <h2>Commencez par<br />le quiz HCM™ — gratuit</h2>
+    <p>5 questions. 3 minutes. Votre profil HCM™ dominant identifié et la formation la mieux adaptée à votre pratique professionnelle recommandée immédiatement.</p>
+    <a href="https://www.2dmp-institut.fr/quiz" class="btn-dark" style="display:inline-block; margin-right:1rem;">Faire le quiz →</a>
+    <a href="https://www.2dmp-institut.fr/formations" class="btn-dark" style="display:inline-block; background:rgba(10,10,10,0.2);">Voir les formations →</a>
+  </div>
+</div>
+
+<footer>
+  <img src="https://www.2dmp-institut.fr/FULL_TEXT_LIGHT.png" alt="Institut 2DMP" />
+  <div class="footer-links">
+    <a href="https://www.2dmp-institut.fr">Plateforme LMS</a>
+    <a href="https://www.2dmp-institut.fr/formations">Formations</a>
+    <a href="https://www.2dmp-institut.fr/quiz">Quiz HCM™</a>
+    <a href="https://www.2dmp-institut.fr/parcours">La Voie HCM™</a>
+    <a href="https://www.2dmp-institut.fr/references">Bibliographie</a>
+    <a href="https://www.2dmp-institut.fr/forum">Communauté</a>
+    <a href="/cdn-cgi/l/email-protection#72111d1c061311063240161f025f1b1c01061b0607065c1400">Contact</a>
+  </div>
+  <div class="footer-copy">© 2026 Institut 2DMP · Institut DrDLM du Mouvement et de la Performance · SIRET 101 646 875 R.C.S. Bordeaux</div>
+  <div class="footer-trademarks">HCM™ · DrDLM™ · CE® · COF™ · 2DMP · No Break Point™ — Marques déposées · INPI 2024–2026</div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ── Tracking affilié — ?ref=CODE ─────────────────────────────────────────────
+(function() {
+  const params = new URLSearchParams(window.location.search);
+  const ref = params.get('ref');
+  if (ref) {
+    localStorage.setItem('affiliate_ref', ref);
+    fetch('https://www.2dmp-institut.fr/api/affiliate/track', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: ref, event: 'click' })
+    }).catch(() => {});
+    document.querySelectorAll('a[href*="2dmp-institut.fr"]').forEach(function(a) {
+      const u = new URL(a.href);
+      u.searchParams.set('ref', ref);
+      a.href = u.toString();
+    });
+  }
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"7f7b0fd8732c4326aae4b9d58d5c514a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
